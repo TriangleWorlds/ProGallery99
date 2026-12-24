@@ -1,0 +1,9 @@
+# Gradle
+.gradle/
+ProGallery/build/
+ProGallery/app/build/
+
+# Android Studio / IDE
+.idea/
+*.iml
+local.properties

@@ -1,0 +1,15 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="132dp"
+    android:layout_margin="4dp" android:background="#292C32">
+    <ImageView android:id="@+id/mediaImage" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <TextView android:id="@+id/videoMark" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="top|end"
+        android:layout_margin="6dp" android:paddingHorizontal="7dp" android:paddingVertical="3dp"
+        android:text="▶ VIDEO" android:textColor="#FFFFFF" android:textSize="10sp"
+        android:background="#99000000" android:visibility="gone" />
+    <TextView android:id="@+id/mediaName" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_gravity="bottom"
+        android:padding="5dp" android:maxLines="1" android:ellipsize="end"
+        android:textColor="#FFFFFF" android:textSize="10sp" android:background="#99000000" />
+</FrameLayout>
